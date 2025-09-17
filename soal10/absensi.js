@@ -1,0 +1,1 @@
+export const catatHadir = (siswa) => ({...siswa, status: "hadir", waktu: "08:00"});

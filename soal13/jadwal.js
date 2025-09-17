@@ -1,0 +1,1 @@
+export const cekJadwal = (jadwal, jam) => !jadwal.includes(jam);
